@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<title>Lilium Café y Floristería</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Playfair+Display:wght@400;600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+<link href="style.css" rel="stylesheet">
+    
+    <!-- JavaScript para alerta de bienvenida -->
+<script>
+window.onload = function() {
+            // Crear alerta personalizada con estilo
+            const alertDiv = document.createElement('div');
+            alertDiv.innerHTML = '🌸 ¡Bienvenido a Lilium Café y Floristería! 🌸<br>☕ Disfruta de nuestra experiencia única ☕';
+            alertDiv.style.cssText = `
+                position: fixed;
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%, -50%);
+                background: linear-gradient(135deg, #ffb6c1, #ffc0cb);
+                color: #8b4a6b;
+                padding: 30px;
+                border-radius: 20px;
+                box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+                text-align: center;
+                font-family: 'Dancing Script', cursive;
+                font-size: 24px;
+                font-weight: 600;
+                z-index: 10000;
+                border: 3px solid #ff69b4;
+                animation: pulse 2s infinite;
+            `;
+            
+            // Agregar animación CSS
+            const style = document.createElement('style');
+            style.textContent = `
+                @keyframes pulse {
+                    0% { transform: translate(-50%, -50%) scale(1); }
+                    50% { transform: translate(-50%, -50%) scale(1.05); }
+                    100% { transform: translate(-50%, -50%) scale(1); }
+                }
+            `;
+            document.head.appendChild(style);
+            
+            document.body.appendChild(alertDiv);
+            
+            // Remover la alerta después de 4 segundos
+            setTimeout(() => {
+                alertDiv.remove();
+            }, 4000);
+}
+</script>
+</head>
+
+<body>
+    <!-- Encabezado con navegación -->
+<header>
+<nav>
+            <!-- Logo con tipografía manuscrita -->
+<div class="logo">Lilium</div>
+            
+            <!-- Menú de navegación principal -->
+<ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#ubicacion">Ubicación</a></li>
+                
+                <!-- Menú desplegable para productos -->
+                <li class="dropdown">
+                    <a href="#menu">Menú</a>
+                    <ul class="submenu">
+                        <li><a href="#cafes">Cafés</a></li>
+                        <li><a href="#tes">Tés</a></li>
+                        <li><a href="#pasteleria">Pastelería</a></li>
+                        <li><a href="#bebidas">Bebidas Frías</a></li>
+                    </ul>
+                </li>
+                                
+                <li><a href="#galeria">Galería</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+                <!-- Search bar & cart icon (header right) -->
+                <li class="header-actions">
+                    <div class="header-search">
+                        <input id="header-search-input" type="search" placeholder="Buscar productos, flores o cafés...">
+                        <button id="header-search-btn" aria-label="Buscar">🔍</button>
+                    </div>
+                    <div class="cart-icon" id="cart-icon" title="Ver carrito">
+                        🛒 <span id="cart-count">0</span>
+                    </div>
+                </li>
+</ul>
+</nav>
+</header>
+
+
+    <!-- Contenido principal -->
+<main>
+        <!-- Sección de bienvenida -->
+        <section id="inicio" class="hero">
+            <!-- Imagen de fondo semi-transparente -->
+            <div class="hero-background">
+                <img src="Fondo.jpg" alt="Café y Floristería" class="hero-bg-image">
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="hero-content">
+<h1>Bienvenidos a Lilium</h1>
+                <p>Un espacio donde la naturaleza y el café se encuentran para crear experiencias únicas</p>
+                <div class="hero-decorations">
+                    <span class="flower">🌸</span>
+                    <span class="coffee">☕</span>
+                    <span class="flower">🌺</span>
+                </div>
+            </div>
+</section>
+
+        <!-- Sección sobre nosotros -->
+        <section id="nosotros" class="section">
+            <div class="container">
+                <h2>Conócenos</h2>
+                <div class="content-grid">
+                    <div class="text-content">
+<p>Bienvenidos a Lilium, un rincón donde la naturaleza y la calidez se encuentran en cada flor y en cada taza de café. Nuestra floristería-cafetería es un espacio pensado para quienes buscan más que un simple café o un ramo de flores: es un lugar de experiencias únicas.</p>
+                        <p>Desde 2020, hemos estado creando momentos especiales combinando la frescura de nuestras flores con el aroma irresistible de nuestro café artesanal.</p>
+                    </div>
+                    <div class="video-content">
+                        <!-- Video de presentación -->
+                        <div class="video-container">
+                            <video width="100%" controls poster="video-poster.jpg" preload="metadata" muted>
+                                <source src="PixVerse_V4_Sound_Effect_720P_sonido_de_risas_.mp4" type="video/mp4">
+                            
+</video>
+                 
+</section>
+
+        <!-- Sección de ubicación -->
+        <section id="ubicacion" class="section">
+            <div class="container">
+                <h2>Nuestra Ubicación</h2>
+                <div class="location-info">
+                    <div class="address">
+                        <h3>📍 Dirección</h3>
+                        <p>Av. Rosales 1234, Local 5<br>San Isidro, Lima, Perú</p>
+                        <p><strong>Horarios:</strong><br>
+                        Lunes a Viernes: 7:00 AM - 8:00 PM<br>
+                        Sábados: 8:00 AM - 9:00 PM<br>
+                        Domingos: 9:00 AM - 7:00 PM</p>
+                    </div>
+                    <div class="map">
+                        <!-- Mapa de Google Maps embebido -->
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3901.5!2d-77.0282!3d-12.0464!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTLCsDAyJzQ3LjEiUyA3N8KwMDEnNDEuNiJX!5e0!3m2!1ses!2spe!4v1234567890" 
+                            width="100%" 
+                            height="300" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+</section>
+
+        <!-- Sección del menú -->
+        <section id="menu" class="section">
+            <div class="container">
+                <h2>Nuestro Menú</h2>
+                <!-- Barra de información relacionada con Floristería -->
+                <div class="info-bar">
+                    <p>💐 Floristería disponible: ramos, plantas y arreglos especiales. Explora nuestras flores y agrégalas a tu carrito.</p>
+                    <button class="btn-ghost" id="info-bar-see-flores" data-filter="flores">Ver Flores</button>
+                </div>
+                <!-- Filtros de categoría (Cafés / Flores) -->
+                <div class="product-filters">
+                    <button class="filter-btn active" data-filter="all">Todos</button>
+                    <button class="filter-btn" data-filter="cafes">☕ Cafés</button>
+                    <button class="filter-btn" data-filter="flores">💐 Flores</button>
+                </div>
+
+                <!-- Grid responsive de productos (renderizado por JS) -->
+                <div id="product-grid" class="product-grid"></div>
+
+                <!-- Mensaje si no hay resultados -->
+                <p id="no-results" style="display:none;">No se encontraron productos que coincidan.</p>
+            </div>
+        </section>
+
+        <!-- Floristería: la sección completa fue eliminada, se mantiene una barra de información en el Menú -->
+
+        <!-- Galería de fotos -->
+        <section id="galeria" class="section">
+            <div class="container">
+                <h2>Galería de Fotos</h2>
+                <p>Conoce nuestro espacio y algunos de nuestros productos</p>
+                
+                <!-- Galería de imágenes -->
+                <div class="gallery">
+                    <div class="gallery-item">
+                        <img src="interior.jpg" alt="Interior del café" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h4>Nuestro Espacio</h4>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="latte.jpg" alt="Café Latte" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h4>Café Latte</h4>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="freccas.jpg" alt="Flores Frescas" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h4>Flores Frescas</h4>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="flores.jpg" alt="Pastelería" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h4>Nuestra Pastelería</h4>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="jardin.jpg" alt="Jardín Exterior" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h4>Jardín Exterior</h4>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="arreglo.jpg" alt="Arreglo Floral" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h4>Arreglo Floral</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+</section>
+
+        <!-- Formulario de contacto -->
+        <section id="contacto" class="section">
+            <div class="container">
+                <h2>Contáctanos</h2>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h3>Información de Contacto</h3>
+                        <div class="contact-item">
+                            <strong>📞 Teléfono:</strong>
+                            <p>+51 987 654 321</p>
+                        </div>
+                        <div class="contact-item">
+                            <strong>📧 Email:</strong>
+                            <p>info@liliumcafe.com</p>
+                        </div>
+                        <div class="contact-item">
+                            <strong>📍 Dirección:</strong>
+                            <p>Av. Rosales 1234, Local 5<br>San Isidro, Lima, Perú</p>
+                        </div>
+                        <div class="contact-item">
+                            <strong>🕒 Horarios:</strong>
+                            <p>Lun-Vie: 7:00 AM - 8:00 PM<br>
+                            Sáb: 8:00 AM - 9:00 PM<br>
+                            Dom: 9:00 AM - 7:00 PM</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form">
+                        <h3>Envíanos un Mensaje</h3>
+                        <form action="#" method="post">
+                            <div class="form-group">
+                                <label for="nombre">Nombre:</label>
+                                <input type="text" id="nombre" name="nombre" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">Email:</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="telefono">Teléfono:</label>
+                                <input type="tel" id="telefono" name="telefono">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="asunto">Asunto:</label>
+                                <select id="asunto" name="asunto" required>
+                                    <option value="">Selecciona un asunto</option>
+                                    <option value="reserva">Reserva de Mesa</option>
+                                    <option value="pedido">Pedido de Flores</option>
+                                    <option value="evento">Evento Especial</option>
+                                    <option value="consulta">Consulta General</option>
+                                    <option value="queja">Queja o Sugerencia</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="mensaje">Mensaje:</label>
+                                <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+                            </div>
+                            
+                            <button type="submit" class="submit-btn">Enviar Mensaje</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Lilium</h3>
+                    <p>Donde la naturaleza y el café se encuentran</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#menu">Menú</a></li>
+                        <li><a href="#galeria">Galería</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Redes Sociales</h4>
+                    <div class="social-links">
+                        <a href="#">📘 Facebook</a>
+                        <a href="#">📷 Instagram</a>
+                        <a href="#">🐦 Twitter</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Lilium Café y Floristería. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Drawer (hidden by default) -->
+    <div id="cart-drawer" class="cart-drawer" aria-hidden="true">
+        <div class="cart-overlay"></div>
+        <aside class="cart-panel" role="dialog" aria-modal="true">
+            <header class="cart-panel-header">
+                <h3>Tu carrito</h3>
+                <button id="cart-close-btn" aria-label="Cerrar carrito">✕</button>
+            </header>
+            <div class="cart-panel-body">
+                <ul id="cart-items" class="cart-items"></ul>
+            </div>
+            <footer class="cart-panel-footer">
+                <div class="cart-total">Total: S/. <span id="cart-total">0.00</span></div>
+                <div class="cart-actions">
+                    <button id="cart-empty-btn" class="btn-ghost">Vaciar</button>
+                    <button id="cart-checkout-btn" class="btn-add">Pagar</button>
+                </div>
+            </footer>
+        </aside>
+    </div>
+
+    <!-- External JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
